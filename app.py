@@ -2,7 +2,7 @@ import streamlit as st
 import random
 
 st.set_page_config(page_title="Guessing Game", page_icon="🎲")
-st.title("🎲 Welcome to the Guessing Game!")
+st.title("🎲 Welcome to the Rishi's Guessing Game!")
 
 
 if "secret_number" not in st.session_state:
